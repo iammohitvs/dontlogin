@@ -14,8 +14,11 @@ datasource db {
 }
 
 model Uploads {
-  id String @id @unique @default(uuid())
-  fileName String @unique
-  fileLink String @unique
-  code String
+  id        String   @id @unique @default(uuid())
+  fileName  String   @unique
+  fileLink  String   @unique
+  code      String
+  createdAt DateTime @default(now())
+
+  @@index([code, createdAt])
 }
