@@ -8,6 +8,9 @@ export async function POST(request: NextRequest) {
         where: {
             code,
         },
+        orderBy: {
+            createdAt: "desc",
+        },
         select: {
             fileLink: true,
         },
