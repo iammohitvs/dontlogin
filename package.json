@@ -9,6 +9,9 @@
         "lint": "next lint",
         "postinstall": "prisma generate"
     },
+    "engines": {
+        "node": "26.x"
+    },
     "dependencies": {
         "@aws-sdk/client-s3": "^3.651.1",
         "@aws-sdk/s3-request-presigner": "^3.651.1",
